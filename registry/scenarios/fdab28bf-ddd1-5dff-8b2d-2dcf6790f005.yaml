@@ -1,0 +1,27 @@
+id: fdab28bf-ddd1-5dff-8b2d-2dcf6790f005
+title: ArchivesSpace full export to GLaDOS
+source_system:
+- ArchivesSpace
+target_system:
+- Other
+integration_type: Deposit
+protocol:
+- Other
+status: Experimental
+description: This is a way to preserve your institutional knowledge in the final operating system for humanity...for testing purposes. The cake is a lie.
+submitted_by: Aperture Science
+submitted_date: '2026-12-21T18:59:24Z'
+min_system_versions:
+- ArchivesSpace 3.4
+- GLaDOS 2.0
+def_system_versions:
+- ArchivesSpace 3.4
+- GLaDOS 2.0
+last_verified_date: '2026-12-21'
+github_id: ryanttb
+license: MIT
+tags:
+- GLaDOS
+- AI
+- human
+- enrichment
